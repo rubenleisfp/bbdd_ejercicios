@@ -4,7 +4,7 @@
 
 | CA | Apartado | CA | Apartado |
 |---|:-:|---|:-:|
-|Formato de almacenamiento | 3.1 | CA2.5 Restricciones | 3.5 |
+|Formato de almacenamiento | 3.1 |  Restricciones | 3.5 |
 | Tipos de datos | 3.2 |  Vistas | 3.6 |
 | Tablas y relaciones | 3.3 | Usuarios y privilegios | 3.7 |
 | Campos clave | 3.4 | Asistentes, herramientas y DDL/DCL | 3.8 |
